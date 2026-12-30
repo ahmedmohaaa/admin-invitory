@@ -12,7 +12,7 @@ const menuItems = [
   { path: '/', label: 'لوحة التحكم', icon: LayoutDashboard, section: 'main' },
   { path: '/users', label: 'المستخدمين', icon: Users, section: 'main' },
   { path: '/invitations', label: 'الدعوات', icon: Mail, section: 'main' },
-  { path: '/guests', label: 'المدعوين', icon: UserCircle, section: 'main' },
+//  { path: '/guests', label: 'المدعوين', icon: UserCircle, section: 'main' },
   { path: '/music', label: 'الموسيقى', icon: Music2 },   // import { Music2 } from 'lucide-react';
 
   { path: '/templates', label: 'القوالب', icon: Palette, section: 'content' },
