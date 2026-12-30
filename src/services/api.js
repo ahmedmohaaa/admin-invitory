@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // ✅ رابط الباك اند على Contabo — ثابت في الكود (عدّله من هنا فقط عند تغيّر السيرفر)
-const API_BASE_URL = 'https://www.invitory.net/api';
+const API_BASE_URL = 'https://api.invitory.net/api';
 // للتطوير المحلي: علّق السطر أعلاه وفعّل هذا السطر
 // const API_BASE_URL = 'http://127.0.0.1:8000/api';
 
